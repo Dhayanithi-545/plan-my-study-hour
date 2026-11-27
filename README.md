@@ -6,7 +6,7 @@ An intelligent, stateful academic planning agent built with **LangGraph**, **Lan
 
 ## 1. Project Title
 **Study Planner AI: Intelligent Academic Schedule & Deadline Management Agent**
-
+ 
 ---
 
 ## 2. Project Overview
